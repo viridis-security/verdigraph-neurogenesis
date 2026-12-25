@@ -13,7 +13,7 @@ LABEL org.opencontainers.image.title="verdigraph-mcp" \
       org.opencontainers.image.source="https://github.com/viridis-security/verdigraph-neurogenesis" \
       org.opencontainers.image.documentation="https://github.com/viridis-security/verdigraph-neurogenesis#readme" \
       org.opencontainers.image.licenses="MIT" \
-      org.opencontainers.image.vendor="Viridis LLC"
+      org.opencontainers.image.vendor="Viridis North LLC"
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
