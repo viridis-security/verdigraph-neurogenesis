@@ -211,6 +211,6 @@ To cite:
 
 ## License & contact
 
-MIT. Maintained by Viridis LLC. Contact: `hartjustin6@gmail.com`.
+MIT. Maintained by Viridis North LLC. Contact: `hartjustin6@gmail.com`.
 
 This is an experimental research framework. It does not create autonomous unrestricted self-modifying AI. All growth and pruning actions are constrained by explicit genome rules, safety invariants, and an auditable ledger.

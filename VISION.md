@@ -30,7 +30,7 @@ and evaluators.
 
 ## Why Viridis
 
-Viridis LLC is a conservation technology company. Verdigraph is one of three
+Viridis North LLC is a conservation technology company. Verdigraph is one of three
 interconnected projects we're building:
 
 - **HDFM** — Hierarchical Dendritic Forest Management: graph-based planning of forest corridors
